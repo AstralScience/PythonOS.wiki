@@ -5,7 +5,7 @@ PythonOS is an **O**perating **S**ystem, designed to simulate how the user inter
 Attributions:
 Cohere API | AI Communication
 ```html
-<a href="https://open-meteo.com/">Weather data by Open-Meteo.com</a>
+https://open-meteo.com  |  Weather data by Open-Meteo.com
 ```
 
 # Installation and Basic Procedures
