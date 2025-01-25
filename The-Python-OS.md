@@ -40,8 +40,14 @@ Creates a custom command, allowing for the making of applications.
 * execute | The Q#/Python script which will run when the command is called.
 ```
 ```py
-code = "string = input('Please select a string: ')@print(string)"
-QSharp.createCommand("!print", "Prints a string", code)
+# File Manager:
+code = """string = input('Please select a string: ')@print(string)"""@QSharp.createCommand("!print", "Prints a string", code)
+
+
+# QCode Editor:
+1: code = """string = input('Please select a string: ')
+2: print(string)"""
+3: QSharp.createCommand("!print", "Prints a string", code)
 ```
 
 Here's a demonstration on how to use the method: deleteCommand()
